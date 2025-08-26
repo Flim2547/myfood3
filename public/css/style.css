@@ -9,7 +9,7 @@ body {
 
 /* Header Styles */
 header {
-    background-color: #d32f2f;
+    background-color: #2f97d3a8;
     color: white;
     padding: 1rem;
     box-shadow: 0 2px 4px rgba(0,0,0,0.1);
@@ -49,7 +49,7 @@ main {
 
 h2 {
     text-align: center;
-    color: #d32f2f;
+    color: #2f97d3a8;
     margin-bottom: 2rem;
 }
 
@@ -82,7 +82,7 @@ h2 {
 
 .btn-menu {
     display: inline-block;
-    background-color: #d32f2f;
+    background-color: #2f97d3a8;
     color: white;
     padding: 0.75rem 1.5rem;
     text-decoration: none;
@@ -92,7 +92,7 @@ h2 {
 }
 
 .btn-menu:hover {
-    background-color: #b71c1c;
+    background-color: #2f97d3a8;
 }
 
 /* Menu Grid */
@@ -125,7 +125,7 @@ h2 {
 }
 
 .menu-card h3 {
-    color: #d32f2f;
+    color: #2f97d3a8;
     margin-bottom: 0.5rem;
 }
 
@@ -136,7 +136,7 @@ h2 {
 
 .menu-card a {
     display: inline-block;
-    background-color: #d32f2f;
+    background-color: #2f97d3a8;
     color: white;
     padding: 0.5rem 1rem;
     text-decoration: none;
@@ -145,7 +145,7 @@ h2 {
 }
 
 .menu-card a:hover {
-    background-color: #b71c1c;
+    background-color: #2f97d3a8;
 }
 
 /* Menu Detail Styles */
@@ -198,7 +198,7 @@ h2 {
 }
 
 .info-item strong {
-    color: #d32f2f;
+    color: #2f97d3a8;
     display: inline-block;
     min-width: 120px;
 }
@@ -206,7 +206,7 @@ h2 {
 .price {
     text-align: center;
     font-size: 1.3rem;
-    color: #d32f2f;
+    color: #2f97d3a8;
     margin: 1.5rem 0;
     padding: 1rem;
     background-color: #fff3e0;
@@ -254,7 +254,7 @@ h2 {
 
 .developer-info h3 {
     text-align: center;
-    color: #d32f2f;
+    color: #2f97d3a8;
     font-size: 1.5rem;
     margin-bottom: 2rem;
 }
@@ -267,9 +267,9 @@ h2 {
 }
 
 .info-section h4 {
-    color: #d32f2f;
+    color: #2f97d3a8;
     margin-bottom: 1rem;
-    border-bottom: 2px solid #d32f2f;
+    border-bottom: 2px solid #2f97d3a8;
     padding-bottom: 0.5rem;
 }
 
